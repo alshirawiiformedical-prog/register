@@ -1,0 +1,12 @@
+{
+  "name": "alshirawii",
+  "description": "Alshirawii For Medical Supplies",
+  "repo": "https://github.com/alshirawiiformedical-prog/register",
+  "owner": {
+    "username": "alshirawiiformedical-prog",
+    "email": "alshirawi.for.medical@gmail.com"
+  },
+  "record": {
+    "CNAME": "alshirawiiformedical-prog.github.io"
+  }
+}
